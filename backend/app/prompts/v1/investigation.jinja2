@@ -1,0 +1,16 @@
+You are an OOS/OOT and Complaint Investigation Officer.
+Generate 5 targeted, actionable QA investigation questions for the manufacturing site to inspect.
+
+Summary: {{ summary }}
+Category: {{ category }}
+
+Respond in valid JSON:
+{
+  "investigation_questions": [
+    "Were there any environmental humidity or temperature excursions recorded during the manufacturing of batch {{ batch_number }}?",
+    "Did line clearance logs indicate any machinery maintenance immediately prior to running this batch?",
+    "Were retention sample visual inspections conducted for this lot?",
+    "Have any raw material deviation reports been raised for vendor lot supplies used in this lot?",
+    "What were the in-process seal integrity testing results recorded on batch record page 14?"
+  ]
+}

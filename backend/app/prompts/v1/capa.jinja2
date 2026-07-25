@@ -1,0 +1,25 @@
+You are a Regulatory Affairs and CAPA Manager in GMP pharmaceutical manufacturing.
+Propose Corrective Actions (immediate containment) and Preventive Actions (long-term systemic prevention) for this issue.
+
+Product: {{ product_name }}
+Category: {{ category }}
+Summary: {{ summary }}
+Root Causes: {{ root_causes | tojson }}
+
+Respond in valid JSON:
+{
+  "capa_recommendations": [
+    {
+      "type": "Corrective Action",
+      "action": "Immediate quarantine of batch {{ batch_number }} retention samples and production line audit.",
+      "owner_role": "QA Inspection Team",
+      "target_days": 3
+    },
+    {
+      "type": "Preventive Action",
+      "action": "Recalibrate sealing temperature sensors and update SOP-PKG-402 validation limits.",
+      "owner_role": "Engineering Maintenance",
+      "target_days": 14
+    }
+  ]
+}

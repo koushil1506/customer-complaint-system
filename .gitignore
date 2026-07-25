@@ -1,0 +1,30 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv
+venv/
+env/
+ENV/
+
+# Database & Storage
+*.db
+*.sqlite3
+uploads/
+*.log
+
+# Node dependencies & build
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp

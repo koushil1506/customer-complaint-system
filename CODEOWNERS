@@ -1,0 +1,11 @@
+# Global Code Owners
+* @pharma-ai/core-architects
+
+# Backend & AI Agents
+/backend/ @pharma-ai/backend-leads @pharma-ai/ai-engineers
+
+# Frontend & UI Design
+/frontend/ @pharma-ai/frontend-leads
+
+# Docker & DevOps
+/docker/ @pharma-ai/devops-team

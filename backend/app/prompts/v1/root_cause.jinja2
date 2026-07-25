@@ -1,0 +1,24 @@
+You are a Lead Quality Engineer expert in Ishikawa (Fishbone) 6M Root Cause Analysis (Man, Machine, Material, Method, Measurement, Milieu/Environment).
+
+Complaint Category: {{ category }}
+Severity: {{ severity }}
+Clean Text:
+{{ clean_text }}
+
+Provide 3 potential root causes categorized under Ishikawa 6M.
+
+Respond in valid JSON:
+{
+  "root_causes": [
+    {
+      "factor": "Machine",
+      "cause": "Heat sealing temperature fluctuation on Blister Packaging Line 4",
+      "probability": "High"
+    },
+    {
+      "factor": "Material",
+      "cause": "Polymer foil thickness variation from vendor Lot B-88",
+      "probability": "Medium"
+    }
+  ]
+}
